@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Layar OTG Mirror</string>
+    <string name="tagline">Jadikan satu HP sebagai layar monitor untuk HP lainnya lewat kabel OTG (USB Tethering) atau Wi-Fi lokal.</string>
+
+    <string name="mode_receiver_title">Mode Layar Monitor</string>
+    <string name="mode_receiver_desc">Buka di HP kedua. Menampilkan layar game dari HP Pengirim secara penuh (landscape).</string>
+
+    <string name="mode_sender_title">Mode Pengirim (HP Game)</string>
+    <string name="mode_sender_desc">Buka di HP yang dipakai bermain. Mengirim aliran video H.264 latensi rendah.</string>
+
+    <string name="quick_guide_title">Cara Sambung Cepat via Kabel OTG</string>
+    <string name="quick_guide_body">1. Sambungkan kedua HP memakai kabel data (atau adapter OTG di HP Monitor).\n2. Aktifkan USB Tethering di HP Monitor atau HP Pengirim (bisa juga pakai Hotspot/Wi-Fi lokal).\n3. Buka Mode Layar Monitor di HP kedua, lalu catat alamat IP yang muncul.\n4. Buka Mode Pengirim di HP game, masukkan IP tersebut, lalu tekan Mulai Bagikan Layar.</string>
+
+    <string name="sender_screen_title">Mode Pengirim</string>
+    <string name="sender_screen_subtitle">Masukkan alamat IP yang tampil di HP Layar Monitor</string>
+    <string name="label_target_ip">IP HP Layar Monitor</string>
+    <string name="hint_target_ip">Contoh: 192.168.42.129</string>
+    <string name="label_port">Port</string>
+    <string name="label_resolution">Resolusi Maksimal</string>
+    <string name="label_fps">Target FPS</string>
+    <string name="label_bitrate">Bitrate Video</string>
+    <string name="btn_start_share">Mulai Bagikan Layar</string>
+    <string name="btn_stop_share">Hentikan Berbagi</string>
+    <string name="btn_open_tethering">Buka Pengaturan Tethering USB</string>
+    <string name="sender_tip_note">Catatan: Sebagian game/aplikasi yang memasang proteksi layar (FLAG_SECURE) akan tampil hitam. Jika HP mulai terasa panas saat main lama, turunkan resolusi ke 540p atau 720p.</string>
+
+    <string name="status_idle">Status: Siap digunakan</string>
+    <string name="notif_channel_name">Layar OTG Mirror</string>
+    <string name="notif_channel_desc">Menampilkan status aktif saat layar dibagikan ke HP lain</string>
+    <string name="notif_title">Berbagi layar sedang aktif</string>
+    <string name="notif_action_stop">Hentikan</string>
+
+    <string name="receiver_waiting">Menunggu koneksi dari HP Pengirim…</string>
+    <string name="receiver_ip_hint">Ketik salah satu IP dan Port di bawah ini pada Mode Pengirim</string>
+    <string name="btn_apply_port">Terapkan</string>
+    <string name="btn_refresh_ip">Segarkan IP</string>
+    <string name="btn_exit">Keluar</string>
+    <string name="btn_disconnect">Putus</string>
+</resources>
