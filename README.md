@@ -7,17 +7,6 @@ Aplikasi Android sederhana (satu APK dengan dua peran) untuk menampilkan layar s
 - **Mode Pengirim (HP Game):** Berjalan di *foreground service* (aman untuk Android 14+), pilihan resolusi (`540p`/`720p`/`1080p`), FPS (`30`/`60`), dan bitrate (`2`–`8 Mbps`), tombol cepat ke pengaturan tethering USB, dan tombol **Hentikan** langsung dari notifikasi.
 - **Adaptif Orientasi:** Jika HP pengirim diputar dari *portrait* ke *landscape* saat masuk game, encoder otomatis membangun ulang ukuran frame dan mengirim konfigurasi baru ke HP monitor.
 
-## Cara Build APK di GitHub (Gratis, Tanpa Android Studio)
-1. **Ekstrak** file `LayarOTGMirror.zip` di komputer atau HP.
-2. Buat repository baru di **GitHub** (misalnya `layar-otg-mirror`).
-3. Upload **seluruh isi folder** `LayarOTGMirror` ke repository tersebut.
-   > **Penting:** Pastikan folder tersembunyi **`.github/workflows/build-apk.yml`** ikut ter-upload! Jika upload lewat web UI GitHub melewati folder `.github`, buat file tersebut secara manual lewat tombol **Add file → Create new file** dengan path persis `.github/workflows/build-apk.yml`, lalu salin isinya dari hasil ekstrak.
-4. Buka tab **Actions** di repository GitHub kamu.
-   - Workflow **Build Android Debug APK** akan berjalan otomatis setiap kali ada *push* ke branch `main`/`master` (atau bisa dijalankan manual lewat tombol **Run workflow**).
-5. Tunggu sampai proses selesai (tanda centang hijau, biasanya 2–5 menit).
-6. Klik workflow yang berhasil, gulir ke bagian **Artifacts**, lalu unduh **`LayarOTGMirror-debug-apk`**.
-7. Ekstrak file zip hasil unduhan untuk mendapatkan **`app-debug.apk`**, lalu install di kedua HP Android (aktifkan izin install dari sumber tidak dikenal jika diminta).
-
 ## Cara Pakai Lewat Kabel OTG
 1. Hubungkan kedua HP memakai kabel data **USB-C ke USB-C**, atau pasang **adapter OTG** di HP Layar Monitor lalu sambungkan kabel data ke HP Pengirim.
 2. Aktifkan **Penambatan USB (USB Tethering)** pada salah satu HP agar kedua HP mendapatkan alamat IP lokal di jaringan USB. (Bisa juga memakai Hotspot/Wi-Fi lokal satu jaringan tanpa kabel.)
